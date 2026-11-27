@@ -1,0 +1,5 @@
+data/*.json
+data/*.tmp
+data/images/
+data/imports/
+.tools/

@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Tourism GUI",
+      "type": "process",
+      "command": "swipl",
+      "args": ["-s", "tourism_web.pl", "-g", "main"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Test Tourism Web GUI",
+      "type": "process",
+      "command": "swipl",
+      "args": ["-s", "web_tests.pl", "-g", "run_tests", "-t", "halt"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Test Tourism Directory",
+      "type": "process",
+      "command": "swipl",
+      "args": ["-s", "tests.pl", "-g", "run_tests", "-t", "halt"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}
